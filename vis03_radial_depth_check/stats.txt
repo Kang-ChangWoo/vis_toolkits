@@ -1,0 +1,10 @@
+erp_depth:        erp_depth.npy
+erp_depth_radial: erp_depth_radial.npy
+Shape: 512x1024
+
+Raw depth:    min=0.000000  max=6.798243
+Radial depth: min=0.600675  max=9.128540
+
+Floor P_y (175104 pixels):
+  Raw:    mean=-1.260733  std=0.321003
+  Radial: mean=-1.454832  std=0.261414

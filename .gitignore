@@ -1,0 +1,30 @@
+# Heavy binary / output formats
+*.mp4
+*.zip
+*.tar.gz
+*.tar
+*.npy
+*.ply
+*.wav
+*.h5
+*.hdf5
+*.pth
+*.ckpt
+
+# Per-scene generated outputs (data, not code)
+vis*/matterport3d_*/
+vis*/scenario_*/
+vis*/out/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*~
+*.swp
